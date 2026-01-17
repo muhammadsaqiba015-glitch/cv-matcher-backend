@@ -1,0 +1,6 @@
+# Uploads Directory
+
+This directory is used for temporary storage of uploaded files during processing.
+All files are automatically deleted after analysis.
+
+Do not commit files to this directory.
